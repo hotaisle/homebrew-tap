@@ -3,23 +3,23 @@
 class Hotaisle < Formula
   desc "Hot Aisle CLI tool"
   homepage "https://github.com/hotaisle/hotaisle-cli"
-  version "v3.0.0"
+  version "v3.0.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hotaisle/hotaisle-cli/releases/download/v3.0.0/hotaisle-cli-v3.0.0-darwin-arm64.tar.gz"
-      sha256 "2982fed4c0f8b5c643c6c6775dec4175d4b3e16e2b8bb27afc8f4e2505202a84"
+      url "https://github.com/hotaisle/hotaisle-cli/releases/download/v3.0.1/hotaisle-cli-v3.0.1-darwin-arm64.tar.gz"
+      sha256 "f9b0b2472c0f2b34058a3a93cc550befd4926855e5f2f0da0a135012047d1c31"
     else
-      url "https://github.com/hotaisle/hotaisle-cli/releases/download/v3.0.0/hotaisle-cli-v3.0.0-darwin-amd64.tar.gz"
-      sha256 "b7bb8b56bfa5f216266fa1ae9385f7373b2cbfe9c296e2b58483072cad953668"
+      url "https://github.com/hotaisle/hotaisle-cli/releases/download/v3.0.1/hotaisle-cli-v3.0.1-darwin-amd64.tar.gz"
+      sha256 "8c2b601cbc30cd0e70a5c62a2d6d4ef39b075498b255631b2572aae9f7f23b17"
     end
   end
 
   def install
     if Hardware::CPU.arm?
-      bin.install "hotaisle-cli-v3.0.0-darwin-arm64" => "hotaisle"
+      bin.install "hotaisle-cli-v3.0.1-darwin-arm64" => "hotaisle"
     else
-      bin.install "hotaisle-cli-v3.0.0-darwin-amd64" => "hotaisle"
+      bin.install "hotaisle-cli-v3.0.1-darwin-amd64" => "hotaisle"
     end
   end
 
